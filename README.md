@@ -30,5 +30,7 @@
    cd YMH219-FaceRecognition
 
   ## Ekran Görüntüleri 
+  
   **screenshots/01-yuz-algilama.png**
+  
   **screenshots/02-goruntu-ve-kayit.png**
